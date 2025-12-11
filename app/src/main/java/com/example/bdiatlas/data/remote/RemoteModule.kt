@@ -9,7 +9,7 @@ import retrofit2.converter.moshi.MoshiConverterFactory
 import java.util.concurrent.TimeUnit
 
 object RemoteModule {
-    private const val BASE_URL = "http://192.168.3.221:8000/"
+    private const val BASE_URL = "http://168.231.77.200:8000/"
 
     private val client by lazy {
         OkHttpClient.Builder()
